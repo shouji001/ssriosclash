@@ -69,6 +69,14 @@ anytls://7d7fdbe7-0b44-4225-b913-16d286db8591@yydsnwhgwlsgxjp.jiedddym.com:27734
 anytls://7d7fdbe7-0b44-4225-b913-16d286db8591@zmyzrbzdnlmchghyncrq.jiedddym.com:48513?peer=yydsxgjkhkbscwl.jiedddym.com&udp=1#%E7%A7%BB%E5%8A%A8%E5%A4%87%E7%94%A85
 anytls://7d7fdbe7-0b44-4225-b913-16d286db8591@hkny.ffssslsonline.buzz:32534?peer=ynmzssbhzmsjd.jiedddym.com&udp=1#%E7%A7%BB%E5%8A%A8%E5%A4%87%E7%94%A86
 anytls://7d7fdbe7-0b44-4225-b913-16d286db8591@hkny.ffssslsonline.buzz:65255?peer=yydsxgjkhkbscwl.jiedddym.com&udp=1#%F0%9F%87%A8%F0%9F%87%B3%E7%A7%BB%E5%8A%A8%E5%A4%87%E7%94%A87
+2元0102移动
+anytls://7e1dba69-24ef-494b-b280-b586e61bf119@yuoifgh.lyhycloud.org:12002?peer=www.bing.com&insecure=1&udp=1#SG-01%E7%A7%BB%E5%8A%A8%E5%A4%87%E7%94%A8
+anytls://7e1dba69-24ef-494b-b280-b586e61bf119@yuoifgh.lyhycloud.org:12007?peer=www.bing.com&insecure=1&udp=1#UK-01
+anytls://7e1dba69-24ef-494b-b280-b586e61bf119@yuoifgh.lyhycloud.org:12003?peer=www.bing.com&insecure=1&udp=1#USA-01
+anytls://7e1dba69-24ef-494b-b280-b586e61bf119@yuoifgh.lyhycloud.org:12005?peer=www.bing.com&insecure=1&udp=1#HK-01
+anytls://7e1dba69-24ef-494b-b280-b586e61bf119@yuoifgh.lyhycloud.org:12006?peer=www.bing.com&insecure=1&udp=1#JP-01
+anytls://7e1dba69-24ef-494b-b280-b586e61bf119@yuoifgh.lyhycloud.org:12001?peer=www.bing.com&insecure=1&udp=1#AU-01
+anytls://7e1dba69-24ef-494b-b280-b586e61bf119@yuoifgh.lyhycloud.org:12004?peer=www.bing.com&insecure=1&udp=1#LU-01
 7电信16个
 vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIjfnlLXkv6FXSUZJ5LyY5YWIIiwNCiAgImFkZCI6ICJjYWRpbGFjLnN5c3Rtc2VydmljZS5jb20iLA0KICAicG9ydCI6ICIzNTY5NCIsDQogICJpZCI6ICIxZGZlMDMzYy03NzBiLTRkMjYtOTIyOC0xYWU2ZjUyYjk3ZDUiLA0KICAiYWlkIjogIjAiLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogImNhZGlsYWMuc3lzdG1zZXJ2aWNlLmNvbSIsDQogICJwYXRoIjogIi93cyIsDQogICJ0bHMiOiAidGxzIg0KfQ==
 vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIue6v+i3rzIiLA0KICAiYWRkIjogImNhZGlsYWMuc3lzdG1zZXJ2aWNlLmNvbSIsDQogICJwb3J0IjogIjQ1OTcyIiwNCiAgImlkIjogIjFkZmUwMzNjLTc3MGItNGQyNi05MjI4LTFhZTZmNTJiOTdkNSIsDQogICJhaWQiOiAiMCIsDQogICJuZXQiOiAid3MiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAiY2FkaWxhYy5zeXN0bXNlcnZpY2UuY29tIiwNCiAgInBhdGgiOiAiL3dzIiwNCiAgInRscyI6ICJ0bHMiDQp9
